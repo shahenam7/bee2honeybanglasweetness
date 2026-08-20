@@ -27,7 +27,8 @@ const PRICE_PER_BOTTLE = 100;
 const HOTLINE = "01700000000";
 
 const bn = (value: number | string) =>
-  String(value).replace(/\d/g, (d) => "০১২৩৪৫৬৭৮৯"[Number(d)]);
+  String(value).replace(/\d/g, (d) => "০১২৩৪৫৬৭৮৯".charAt(Number(d)));
+
 
 type Zone = "dhaka" | "outside";
 
